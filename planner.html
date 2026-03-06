@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Study Planner | Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar container">
+      <a class="logo" href="index.html">Study Planner</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="planner.html">Planner</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="tips.html">Study Tips</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Daily Study Planner</h1>
+      <p>Add your study tasks for today.</p>
+
+      <form id="planner-form" class="planner-form">
+        <div class="form-group">
+          <label for="subject">Subject Name</label>
+          <input type="text" id="subject" name="subject" placeholder="e.g. Data Structures" required />
+        </div>
+
+        <div class="form-group">
+          <label for="duration">Study Duration</label>
+          <input type="text" id="duration" name="duration" placeholder="e.g. 1 hour" required />
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority" required>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Add Task</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Today's Tasks</h2>
+      <ul id="task-list" class="task-list">
+        <li class="task-item">
+          <span><strong>Web Development</strong> - 1 hour</span>
+          <span class="tag medium">Medium</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
